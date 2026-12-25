@@ -1,0 +1,46 @@
+/* Dimension Pulse · 作品目录 */
+.cat-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 8px}
+.cat-bar-wrap{gap:8px}
+.cat-input{flex:1 1 240px;min-width:200px;padding:8px 10px;border:1px solid var(--line,#d8dde5);border-radius:6px;background:var(--input-bg,#fff);color:inherit;font-size:14px}
+.cat-year{width:82px;padding:8px 8px;border:1px solid var(--line,#d8dde5);border-radius:6px;background:var(--input-bg,#fff);color:inherit;font-size:14px}
+.cat-dash{color:var(--muted,#6b7280)}
+.cat-bar select{padding:8px 8px;border:1px solid var(--line,#d8dde5);border-radius:6px;background:var(--input-bg,#fff);color:inherit;font-size:14px}
+.cat-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.cat-chips button{padding:5px 12px;border:1px solid var(--line,#d8dde5);border-radius:999px;background:transparent;color:inherit;font-size:13px;cursor:pointer}
+.cat-chips button.active{background:#111827;color:#fff;border-color:#111827}
+.cat-meta{font-size:13px;color:var(--muted,#6b7280);margin:6px 0 10px}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.cat-card{display:flex;gap:12px;border:1px solid var(--line,#e5e7eb);border-radius:10px;padding:12px;background:var(--card,#fff);cursor:pointer;transition:box-shadow .15s}
+.cat-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.cat-cover{width:70px;height:98px;flex:0 0 auto;object-fit:cover;border-radius:6px;background:#eef2f7}
+.cat-cover.ph{display:flex;align-items:center;justify-content:center;font-size:26px;color:#94a3b8}
+.cat-card-body{min-width:0;flex:1}
+.cat-title{font-size:15px;font-weight:600;line-height:1.35;margin:0 0 2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.cat-sub{font-size:12px;color:var(--muted,#6b7280);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cat-badges{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.cat-badges .pill{font-size:11px}
+.cat-sum{font-size:12px;line-height:1.5;color:var(--muted,#6b7280);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;margin-top:4px}
+.cat-res-count{color:#059669;font-weight:600}
+.cat-overlay{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:60;display:flex;justify-content:flex-end}
+.cat-overlay[hidden]{display:none}
+.cat-drawer{width:min(640px,100%);height:100%;overflow-y:auto;background:var(--card,#fff);color:var(--fg,#111827);padding:22px 22px 40px;position:relative;box-shadow:-8px 0 30px rgba(0,0,0,.18)}
+.cat-close{position:absolute;top:12px;right:14px;border:none;background:transparent;font-size:28px;line-height:1;cursor:pointer;color:#64748b}
+.cd-head{display:flex;gap:14px}
+.cd-cover{width:120px;height:168px;object-fit:cover;border-radius:8px;background:#eef2f7;flex:0 0 auto}
+.cd-title{margin:0 0 4px;font-size:20px;line-height:1.3}
+.cd-orig{font-size:13px;color:var(--muted,#6b7280);margin-bottom:6px}
+.cd-meta{font-size:13px;color:var(--muted,#6b7280);line-height:1.7}
+.cd-section{margin-top:16px}
+.cd-section h3{font-size:14px;margin:0 0 6px}
+.cd-summary{font-size:14px;line-height:1.75;white-space:pre-wrap}
+.cd-tags{display:flex;flex-wrap:wrap;gap:5px}
+.cd-res-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 8px}
+.cd-res-head h3{margin:0}
+.cd-res-row{border-top:1px dashed var(--line,#e5e7eb);padding:9px 0}
+.cd-res-title{font-size:13px;line-height:1.5;word-break:break-all}
+.cd-res-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.cd-empty{font-size:13px;color:var(--muted,#6b7280);padding:12px 0}
+@media (max-width:720px){
+  .cat-grid{grid-template-columns:1fr}
+  .cd-head{flex-direction:column}
+}

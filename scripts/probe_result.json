@@ -1,0 +1,803 @@
+[
+ {
+  "name": "ann-news",
+  "url": "https://www.animenewsnetwork.com/news/rss.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 22607,
+  "ms": 1960,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 40,
+  "latest": "2026-12-17 16:18",
+  "sample": "Giant Ojosama Anime Reveals Cast Member, Endin"
+ },
+ {
+  "name": "ann-interesting",
+  "url": "https://www.animenewsnetwork.com/interest/rss.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 21821,
+  "ms": 2794,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 40,
+  "latest": "2026-12-17 04:59",
+  "sample": "Galaxy Express 999 Celebrated With Next Film's"
+ },
+ {
+  "name": "anime-corner",
+  "url": "https://animecorner.me/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 19990,
+  "ms": 891,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 25,
+  "latest": "2026-12-20 03:37",
+  "sample": "Chainsaw Man: Assassins Arc TV Anime Reveals T"
+ },
+ {
+  "name": "crunchyroll-news",
+  "url": "https://www.crunchyroll.com/newsrss",
+  "lang": "en",
+  "status": null,
+  "error": "ParseError: not well-formed (invalid token): line 6, column 65"
+ },
+ {
+  "name": "mal-news",
+  "url": "https://myanimelist.net/rss/news.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 19470,
+  "ms": 762,
+  "ctype": "application/xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-20 03:50",
+  "sample": "'Chainsaw Man: Shikaku-hen' Unveils Supporting"
+ },
+ {
+  "name": "otakuusa",
+  "url": "https://otakuusamagazine.com/feed/",
+  "lang": "en",
+  "status": null,
+  "error": "ParseError: mismatched tag: line 38, column 4"
+ },
+ {
+  "name": "anime-herald",
+  "url": "https://www.animeherald.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 293197,
+  "ms": 5453,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-13 00:38",
+  "sample": "Meeting With Kohsuke Tanabe and Tsugumi Sakura"
+ },
+ {
+  "name": "siliconera",
+  "url": "https://www.siliconera.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 95043,
+  "ms": 1191,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 15,
+  "latest": "2026-12-19 20:00",
+  "sample": "FFXIV Dawntrail: The Art of Succession Relics "
+ },
+ {
+  "name": "noisypixel",
+  "url": "https://noisypixel.net/feed/",
+  "lang": "en",
+  "status": null,
+  "error": "HTTPError: HTTP Error 520: <none>"
+ },
+ {
+  "name": "rpgsite",
+  "url": "https://www.rpgsite.net/rss",
+  "lang": "en",
+  "status": null,
+  "error": "HTTPError: HTTP Error 406: Not Acceptable"
+ },
+ {
+  "name": "gematsu",
+  "url": "https://www.gematsu.com/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 35921,
+  "ms": 1336,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 20,
+  "latest": "2026-12-19 07:00",
+  "sample": "Jujutsu Kaisen Rumble: Survivaton adds Panda, "
+ },
+ {
+  "name": "gematsu-asia",
+  "url": "https://www.gematsu.com/category/asia/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 1006,
+  "ms": 1073,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 0,
+  "latest": null,
+  "sample": ""
+ },
+ {
+  "name": "vg247",
+  "url": "https://www.vg247.com/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 169305,
+  "ms": 5021,
+  "ctype": "application/rss+xml; charset=utf-8",
+  "items": 100,
+  "latest": "2026-06-02 08:41",
+  "sample": "Monopoly Go x The Simpsons crossover is almost"
+ },
+ {
+  "name": "eurogamer",
+  "url": "https://www.eurogamer.net/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 169294,
+  "ms": 1302,
+  "ctype": "application/rss+xml; charset=utf-8",
+  "items": 100,
+  "latest": "2026-12-19 16:31",
+  "sample": "BioShock remake passes 1 million wishlists les"
+ },
+ {
+  "name": "ign-all",
+  "url": "https://feeds.feedburner.com/ign/all",
+  "lang": "en",
+  "status": 200,
+  "bytes": 195605,
+  "ms": 1435,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 20,
+  "latest": "2026-12-20 01:12",
+  "sample": "Riftbound Team Will Adjust Power Costs In Seco"
+ },
+ {
+  "name": "gamespot",
+  "url": "https://www.gamespot.com/feeds/mashup/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 250217,
+  "ms": 2631,
+  "ctype": "application/xml; charset=UTF-8",
+  "items": 15,
+  "latest": "2026-12-19 22:00",
+  "sample": "Pokemon’s Promise Of Lifelong Companions Faces"
+ },
+ {
+  "name": "pcgamer",
+  "url": "https://www.pcgamer.com/rss/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 892063,
+  "ms": 2132,
+  "ctype": "application/xml",
+  "items": 50,
+  "latest": "2026-12-20 00:19",
+  "sample": "Ken Levine says he's 'not meaningfully involve"
+ },
+ {
+  "name": "rps",
+  "url": "https://www.rockpapershotgun.com/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 233026,
+  "ms": 511,
+  "ctype": "application/rss+xml; charset=utf-8",
+  "items": 100,
+  "latest": "2026-12-19 22:55",
+  "sample": "Vampire Party is the latest Vampire Survivors "
+ },
+ {
+  "name": "polygon",
+  "url": "https://www.polygon.com/rss/index.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 18290,
+  "ms": 2867,
+  "ctype": "application/xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 03:15",
+  "sample": "8 Near-Perfect Fantasy Miniseries That Hook Yo"
+ },
+ {
+  "name": "kotaku",
+  "url": "https://kotaku.com/rss",
+  "lang": "en",
+  "status": 200,
+  "bytes": 28782,
+  "ms": 1717,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-19 23:51",
+  "sample": "The Vampire Survivors Go 3D In Free Surprise P"
+ },
+ {
+  "name": "ps-blog",
+  "url": "https://blog.playstation.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 358725,
+  "ms": 2790,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-18 19:32",
+  "sample": "Official PlayStation Podcast Episode 555: GOTY"
+ },
+ {
+  "name": "xbox-wire",
+  "url": "https://news.xbox.com/en-us/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 157984,
+  "ms": 711,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-19 01:42",
+  "sample": "Expanding the Worlds of Halo and Warcraft with"
+ },
+ {
+  "name": "nintendo-life",
+  "url": "https://www.nintendolife.com/feeds/latest",
+  "lang": "en",
+  "status": 200,
+  "bytes": 36746,
+  "ms": 740,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 25,
+  "latest": "2026-12-19 16:00",
+  "sample": "Feature: A Public Apology To Rex From Xenoblad"
+ },
+ {
+  "name": "push-square",
+  "url": "https://www.pushsquare.com/feeds/latest",
+  "lang": "en",
+  "status": 200,
+  "bytes": 34529,
+  "ms": 1145,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 25,
+  "latest": "2026-12-20 01:00",
+  "sample": "Sony Preparing 'Enhanced Shopping Experience' "
+ },
+ {
+  "name": "steam-news",
+  "url": "https://store.steampowered.com/feeds/news.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 60673,
+  "ms": 1053,
+  "ctype": "text/xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-16 01:39",
+  "sample": "Team Fortress 2 Update Released"
+ },
+ {
+  "name": "gi-biz",
+  "url": "https://www.gamesindustry.biz/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 133302,
+  "ms": 1007,
+  "ctype": "application/rss+xml; charset=utf-8",
+  "items": 100,
+  "latest": "2026-12-19 12:23",
+  "sample": "Xbox partners with Skydance for Halo movie and"
+ },
+ {
+  "name": "vgc",
+  "url": "https://www.videogameschronicle.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 14580,
+  "ms": 554,
+  "ctype": "text/xml",
+  "items": 10,
+  "latest": "2026-12-18 14:55",
+  "sample": "GTA 6: Gallivanter Baller ST-D vehicle locatio"
+ },
+ {
+  "name": "gamedeveloper",
+  "url": "https://www.gamedeveloper.com/rss.xml",
+  "lang": "en",
+  "status": 200,
+  "bytes": 75249,
+  "ms": 1172,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 50,
+  "latest": "2026-12-18 19:30",
+  "sample": "007 First Light sequel announced in conjunctio"
+ },
+ {
+  "name": "destructoid",
+  "url": "https://www.destructoid.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 299865,
+  "ms": 772,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 30,
+  "latest": "2026-12-19 21:58",
+  "sample": "How to heal your troops in Defilade"
+ },
+ {
+  "name": "gamesradar",
+  "url": "https://www.gamesradar.com/rss/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 782891,
+  "ms": 3926,
+  "ctype": "application/xml",
+  "items": 50,
+  "latest": "2026-12-19 21:00",
+  "sample": "\"I've played a lot of sweethearts in my time\":"
+ },
+ {
+  "name": "variety",
+  "url": "https://variety.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 20090,
+  "ms": 525,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 01:08",
+  "sample": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ Bu"
+ },
+ {
+  "name": "deadline",
+  "url": "https://deadline.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 25015,
+  "ms": 335,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 12,
+  "latest": "2026-12-20 03:50",
+  "sample": "Caleb Hearon Wants Actors To Stop Getting “Psy"
+ },
+ {
+  "name": "thr",
+  "url": "https://www.hollywoodreporter.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 10807,
+  "ms": 252,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 02:42",
+  "sample": "Kat Dennings Says ‘Nick and Norah’s Infinite P"
+ },
+ {
+  "name": "collider",
+  "url": "https://collider.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 22788,
+  "ms": 1536,
+  "ctype": "application/xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 04:03",
+  "sample": "18 Years Later, Russell Crowe’s Netflix Action"
+ },
+ {
+  "name": "slashfilm",
+  "url": "https://www.slashfilm.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 40633,
+  "ms": 619,
+  "ctype": "text/xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-20 01:45",
+  "sample": "Stephen King's Forgotten '90s Horror Series Wa"
+ },
+ {
+  "name": "indiewire",
+  "url": "https://www.indiewire.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 13453,
+  "ms": 365,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 12,
+  "latest": "2026-12-19 16:30",
+  "sample": "Do You Really Need to See ‘Dune: Part Three’ i"
+ },
+ {
+  "name": "thewrap",
+  "url": "https://www.thewrap.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 122993,
+  "ms": 375,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 00:44",
+  "sample": "Justin Timberlake Was Unhappy With Parts of Hi"
+ },
+ {
+  "name": "animation-mag",
+  "url": "https://www.animationmagazine.net/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 44621,
+  "ms": 715,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-20 03:12",
+  "sample": "In Memoriam: Remembering the Animation and VFX"
+ },
+ {
+  "name": "cartoon-brew",
+  "url": "https://www.cartoonbrew.com/feed",
+  "lang": "en",
+  "status": 200,
+  "bytes": 28036,
+  "ms": 1356,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-18 18:49",
+  "sample": "Santa Claus Is Suspected Of Murder In Sam Chou"
+ },
+ {
+  "name": "movieweb",
+  "url": "https://movieweb.com/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 19942,
+  "ms": 1663,
+  "ctype": "application/xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 03:00",
+  "sample": "10 Major 'Dune' Events From the Books That Hap"
+ },
+ {
+  "name": "screendaily",
+  "url": "https://www.screendaily.com/rss",
+  "lang": "en",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "firstshowing",
+  "url": "https://www.firstshowing.net/feed/",
+  "lang": "en",
+  "status": 200,
+  "bytes": 86015,
+  "ms": 1986,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 20,
+  "latest": "2026-12-19 20:41",
+  "sample": "Official Trailer for Biopic Doc 'Tutu' on Sout"
+ },
+ {
+  "name": "animeanime",
+  "url": "https://animeanime.jp/rss/index.rdf",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 23839,
+  "ms": 822,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 50,
+  "latest": "2026-12-20 04:00",
+  "sample": "えらばれた～☆「トイ・ストーリー」エイリアンがかわいい♪ ピザ・プラネットも登場する「グラニ"
+ },
+ {
+  "name": "natalie-comic",
+  "url": "https://natalie.mu/comic/rss",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "natalie-eiga",
+  "url": "https://natalie.mu/eiga/rss",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "mantan",
+  "url": "https://mantan-web.jp/rss/index.rdf",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "oricon-anime",
+  "url": "https://www.oricon.co.jp/rss/news/oricon_anime.xml",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 410: Gone"
+ },
+ {
+  "name": "animatetimes",
+  "url": "https://animatetimes.com/rss/index.xml",
+  "lang": "ja",
+  "status": null,
+  "error": "ParseError: no element found: line 1, column 0"
+ },
+ {
+  "name": "akiba-souken",
+  "url": "https://akiba-souken.com/rss/index.rdf",
+  "lang": "ja",
+  "status": null,
+  "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+ },
+ {
+  "name": "lisani",
+  "url": "https://www.lisani.jp/feed/",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 97426,
+  "ms": 1482,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 10,
+  "latest": "2026-12-20 04:00",
+  "sample": "「ナガノアニエラフェスタ2026」ダイジェストムービー公開！"
+ },
+ {
+  "name": "animageplus",
+  "url": "https://animageplus.jp/feed",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "otakusoken",
+  "url": "https://otakusoken.com/feed",
+  "lang": "ja",
+  "status": null,
+  "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+ },
+ {
+  "name": "nlab-anime",
+  "url": "https://nlab.itmedia.co.jp/rss/1.0/renai.rdf",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: OK"
+ },
+ {
+  "name": "4gamer",
+  "url": "https://www.4gamer.net/rss/index.xml",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 77567,
+  "ms": 4349,
+  "ctype": "text/xml",
+  "items": 100,
+  "latest": "2026-12-20 03:10",
+  "sample": "引いた1枚で攻撃回数が変わる。デッキ構築型RPG「ミリアサンズ」，カードバトルや箱庭型フィー"
+ },
+ {
+  "name": "famitsu",
+  "url": "https://www.famitsu.com/feed",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "dengeki-online",
+  "url": "https://dengekionline.com/feed/",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "game-watch",
+  "url": "https://game.watch.impress.co.jp/rss.xml",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "denfaminico",
+  "url": "https://news.denfaminicogamer.jp/feed",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 41529,
+  "ms": 1292,
+  "ctype": "text/xml; charset=UTF-8",
+  "items": 50,
+  "latest": "2026-12-20 03:32",
+  "sample": "アニメ『チェンソーマン 刺客篇』 2027年夏に放送開始！ 最新ティザーPV＆吉田ヒロフミ役"
+ },
+ {
+  "name": "automaton-jp",
+  "url": "https://automaton-media.com/feed/",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 98304,
+  "ms": 655,
+  "ctype": "text/xml",
+  "items": 60,
+  "latest": "2026-12-20 03:10",
+  "sample": "注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めな"
+ },
+ {
+  "name": "gamespark",
+  "url": "https://www.gamespark.jp/rss/index.rdf",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 24915,
+  "ms": 1141,
+  "ctype": "application/rss+xml; charset=UTF-8",
+  "items": 50,
+  "latest": "2026-12-20 03:30",
+  "sample": "SRPGにこんな「伸びしろ」があったとは！大発明“しもべ酷使システム”で味方をキルして敵もキ"
+ },
+ {
+  "name": "ign-japan",
+  "url": "https://jp.ign.com/feed.xml",
+  "lang": "ja",
+  "status": 200,
+  "bytes": 142425,
+  "ms": 963,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 40,
+  "latest": "2026-12-20 03:00",
+  "sample": "『紅の砂漠』有料DLC「未知なる旅路」は200時間遊んだ世界をさらに底なしのものに 広大な海"
+ },
+ {
+  "name": "itmedia-games",
+  "url": "https://www.itmedia.co.jp/games/rss/index.rdf",
+  "lang": "ja",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: OK"
+ },
+ {
+  "name": "gcores",
+  "url": "https://www.gcores.com/rss",
+  "lang": "zh",
+  "status": 200,
+  "bytes": 153101,
+  "ms": 284,
+  "ctype": "application/xml; charset=utf-8",
+  "items": 20,
+  "latest": "2026-12-19 15:00",
+  "sample": "黑不提白不提，核周报 12.19"
+ },
+ {
+  "name": "chuapp",
+  "url": "https://www.chuapp.com/feed",
+  "lang": "zh",
+  "status": 200,
+  "bytes": 435190,
+  "ms": 3175,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 30,
+  "latest": "2026-12-19 10:21",
+  "sample": "搜打撤也能萌，《雾海之下》想要这个品类更轻松"
+ },
+ {
+  "name": "chuapp-rss",
+  "url": "https://www.chuapp.com/rss",
+  "lang": "zh",
+  "status": null,
+  "error": "ParseError: mismatched tag: line 19, column 2"
+ },
+ {
+  "name": "yystv",
+  "url": "https://www.yystv.cn/rss/feed",
+  "lang": "zh",
+  "status": 200,
+  "bytes": 174242,
+  "ms": 242,
+  "ctype": "text/xml; charset=utf-8",
+  "items": 12,
+  "latest": "2026-12-19 11:20",
+  "sample": "2026星图游戏嘉年华第二日：主舞台热度不减，各展区人气爆棚"
+ },
+ {
+  "name": "indienova",
+  "url": "https://indienova.com/feed/articles",
+  "lang": "zh",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "3dmgame",
+  "url": "https://www.3dmgame.com/rss/",
+  "lang": "zh",
+  "status": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "gamersky",
+  "url": "https://www.gamersky.com/rss/",
+  "lang": "zh",
+  "status": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "vgtime",
+  "url": "https://www.vgtime.com/rss.jhtml",
+  "lang": "zh",
+  "status": null,
+  "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+ },
+ {
+  "name": "gamer-gnn",
+  "url": "https://gnn.gamer.com.tw/rss.xml",
+  "lang": "zh-Hant",
+  "status": null,
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "name": "4gamers-tw",
+  "url": "https://www.4gamers.com.tw/rss",
+  "lang": "zh-Hant",
+  "status": null,
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "name": "erbing",
+  "url": "https://www.erbingapp.com/rss",
+  "lang": "zh",
+  "status": null,
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "name": "acfan",
+  "url": "https://www.acfan.fun/feed",
+  "lang": "zh",
+  "status": null,
+  "error": "URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+ },
+ {
+  "name": "anilist-api",
+  "url": "https://graphql.anilist.co",
+  "lang": "api",
+  "status": null,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "name": "bangumi-calendar",
+  "url": "https://api.bgm.tv/calendar",
+  "lang": "api",
+  "status": null,
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "name": "steam-top-sellers",
+  "url": "https://store.steampowered.com/api/featuredcategories?cc=cn&l=schinese",
+  "lang": "api",
+  "status": 200,
+  "bytes": 47974,
+  "ms": 934,
+  "ctype": "application/json; charset=utf-8",
+  "items": null,
+  "latest": null,
+  "json_keys": [
+   "specials",
+   "coming_soon",
+   "top_sellers",
+   "new_releases",
+   "genres",
+   "trailerslideshow",
+   "status"
+  ]
+ },
+ {
+  "name": "steam-most-played",
+  "url": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+  "lang": "api",
+  "status": 200,
+  "bytes": 6896,
+  "ms": 901,
+  "ctype": "application/json; charset=UTF-8",
+  "items": null,
+  "latest": null,
+  "json_keys": [
+   "response"
+  ]
+ }
+]

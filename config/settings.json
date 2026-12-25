@@ -1,0 +1,38 @@
+{
+  "host": "127.0.0.1",
+  "port": 8776,
+  "proxy": "http://127.0.0.1:7897",
+  "scheduler": true,
+  "dispatch_interval_sec": 45,
+  "default_refresh_minutes": 20,
+  "max_items_default": 30,
+  "fetch_timeout": 20,
+  "fetch_workers": 8,
+  "max_age_days": 60,
+  "db_path": "data/acg.db",
+  "translate": {
+    "enabled": true,
+    "target": "zh-CN",
+    "workers": 1,
+    "batch_per_cycle": 20,
+    "interval_sec": 6,
+    "timeout": 90,
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "qwen3:14b",
+    "ollama_timeout": 90,
+    "batch_timeout": 180
+  },
+  "radar": {
+    "enabled": true,
+    "interval_minutes": 180,
+    "anilist_limit": 15,
+    "steam_cc": "cn",
+    "steam_lang": "schinese"
+  },
+  "ai": {
+    "enabled": true,
+    "config_path": "<WORKSPACE>\\有声书阅读器\\data\\briefing.local.json",
+    "timeout": 90,
+    "max_tokens": 900
+  }
+}

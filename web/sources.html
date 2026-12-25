@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html data-section="sources" data-suite="acg" data-theme="light" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>信源矩阵 · 抓取健康与覆盖 — 次元脉冲</title>
+<meta content="次元脉冲的信源矩阵：62 个直连 ACGN 信源的健康状态、抓取频率、近 24 小时产出与错误信息。" name="description"/>
+<script src="/ui.js?v=7eec156f305e"></script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/styles.css?v=0396ef1d1b46" rel="stylesheet"/>
+</head>
+<body>
+<header class="suite-header">
+<a class="jw-skip" href="#jw-main">跳到主要内容</a>
+<div class="jw-mast jw-width">
+<a aria-label="经纬 · 次元脉冲首页" class="jw-home" href="/"><svg aria-hidden="true" class="jw-icon jw-seal" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect fill="currentColor" height="24" rx="2" stroke="none" width="24"></rect><g stroke="white" stroke-width="1.15"><circle cx="12" cy="12" r="8.35"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.35"></ellipse><path d="M3.7 12h16.6M5.35 7.35Q12 10.2 18.65 7.35M5.35 16.65Q12 13.8 18.65 16.65"></path></g></svg><strong>经纬</strong></a>
+<nav aria-label="新闻平台" class="suite-sites jw-wide"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a aria-current="page" data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav>
+<details class="jw-drop jw-picker"><summary>次元脉冲<svg aria-hidden="true" class="jw-icon jw-down" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><nav aria-label="切换新闻平台" class="suite-sites jw-pop"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a aria-current="page" data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav></details>
+<div class="jw-tools">
+<span id="jw-date"></span>
+<button aria-controls="jw-health" aria-expanded="false" aria-haspopup="dialog" aria-label="信源体检" class="jw-button jw-health" id="jw-health-open" type="button"><svg aria-hidden="true" class="jw-icon jw-activity" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"></path></svg><span>信源体检</span></button>
+<button aria-label="切换到深色" aria-pressed="false" class="jw-button" id="jw-theme" type="button"><svg aria-hidden="true" class="jw-icon jw-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20.4 14.4A9 9 0 0 1 9.6 3.6a9 9 0 1 0 10.8 10.8Z"></path></svg><svg aria-hidden="true" class="jw-icon jw-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><span>深色</span></button>
+<details class="jw-drop" hidden="" id="jw-apps"><summary aria-label="其他应用" title="其他应用"><svg aria-hidden="true" class="jw-icon jw-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 5h5v5H4zm11 0h5v5h-5zM4 15h5v5H4zm11 0h5v5h-5z"></path></svg></summary><div class="jw-pop"></div></details>
+</div>
+</div>
+<div class="jw-rule"><div class="jw-bar jw-width">
+<nav aria-label="站内导航" class="suite-nav"><a href="/">情报流</a><a href="/radar.html">前沿雷达</a><a href="/briefing.html">每日简报</a><a aria-current="page" href="/sources.html">信源</a></nav>
+<div class="jw-actions"><form class="searchbox jw-search" id="searchForm" role="search"><svg aria-hidden="true" class="jw-icon jw-i-search" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+
+<input aria-label="搜索作品、厂商或角色" autocomplete="off" id="q" name="q" placeholder="搜索作品、厂商或角色" type="search"/>
+<kbd>/</kbd>
+</form></div>
+</div></div>
+<div class="jw-hooks" hidden=""><span class="clock" id="clock">--:--:--</span></div></header><div id="jw-main" tabindex="-1"></div>
+<div class="shell">
+<div class="page-narrow">
+<div class="page-hero">
+<section class="hero">
+
+<h1>信源健康</h1>
+<p class="hero-sub">按语区查看 RSS 与 Atom 订阅的更新、错误和入库情况。</p>
+<div class="hero-meta">各源按自己的刷新周期抓取，支持按语区筛选。</div>
+</section>
+<div class="page-actions">
+<span class="stamp" id="srcStamp"></span>
+<button class="btn primary" id="refreshAllBtn" type="button">立即抓取全部信源</button>
+</div>
+</div>
+<div class="sum-cards" id="sumCards">
+<div class="stat-card"><div class="stat-label">已配置信源</div><div class="stat-value">—</div><div class="stat-sub"></div></div>
+<div class="stat-card"><div class="stat-label">在线</div><div class="stat-value">—</div><div class="stat-sub"></div></div>
+<div class="stat-card"><div class="stat-label">异常</div><div class="stat-value">—</div><div class="stat-sub"></div></div>
+<div class="stat-card"><div class="stat-label">待抓取</div><div class="stat-value">—</div><div class="stat-sub"></div></div>
+</div>
+<div class="zone-tabs" id="zoneTabs">
+<button class="active" data-zone="" type="button">全部</button>
+<button data-zone="jp" type="button">日系</button>
+<button data-zone="en" type="button">欧美</button>
+<button data-zone="cn" type="button">中文</button>
+<button data-zone="kr" type="button">韩系</button>
+</div>
+<div class="jw-table-filter"><input aria-label="在当前清单中搜索" id="jw-table-q" placeholder="搜索当前清单中的名称或状态" type="search"/><span aria-live="polite" id="jw-matched"></span></div><div class="table-wrap">
+<table class="src jw-status-table jw-sources-table">
+<thead>
+<tr>
+<th>信源</th><th>语区</th><th>语言</th><th>类型</th><th>刷新</th><th>状态</th>
+<th>最近抓取</th><th>近 24h</th><th>累计</th><th>最近错误</th>
+</tr>
+</thead>
+<tbody id="srcBody">
+<tr><td class="mono" colspan="10">加载中…</td></tr>
+</tbody>
+</table>
+</div>
+<div class="ingest-log" id="ingestLog"></div>
+<footer class="foot">
+<div><b>次元脉冲 · 信源矩阵</b> — 信源列表定义在 <code>config/sources.json</code>，可按同样的字段格式自行增删。</div>
+<div>状态：ok / 304 = 在线 · error = 最近一次抓取失败（下轮自动重试）· idle = 尚未抓取</div>
+</footer>
+</div>
+</div>
+
+<script src="/sources.js"></script>
+<dialog aria-labelledby="jw-health-title" class="jw-dialog" data-changes='{"ln-news":"新增","comicsbeat-manga":"新增","game-watch":"新增","godot-news":"新增","manga-bookshelf":"新增","blender-dev":"新增","manga-jump":"新增","indienova":"新增","fourgamers-tw":"新增","ps-blog-jp":"新增","anime-corner":"直连","thewrap":"直连","cartoon-brew":"直连","denofgeek":"直连","animeanime":"直连","gamespark":"直连","variety":"直连","variety-film":"直连","variety-tv":"直连","ign-japan":"直连"}' id="jw-health">
+<div class="jw-dhead"><h2 id="jw-health-title">次元脉冲 · 信源体检</h2>
+<button class="jw-button" id="jw-reload" type="button"><svg aria-hidden="true" class="jw-icon jw-i-refresh" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10A8 8 0 1 0 19 16M20 4v6h-6"></path></svg>重读</button>
+<button aria-label="关闭信源体检" class="jw-button jw-close" type="button"><svg aria-hidden="true" class="jw-icon jw-i-close" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div>
+<div class="jw-dtop">
+<p id="jw-summary" role="status"></p>
+<div class="jw-refine"><input aria-label="搜索信源、地区或语言" id="jw-find" placeholder="搜索信源、地区或语言" type="search"/>
+<select aria-label="按状态筛选" id="jw-select"><option value="">全部信源</option><option value="alert">采集异常</option><option value="added">本次新增</option><option value="other">其他调整</option><option value="off">已停用</option><option value="wait">待采集或进行中</option></select></div>
+<div class="jw-legend"><span aria-live="polite" id="jw-count"></span><span>变更标记截至 2026 年 12 月 20 日</span></div>
+</div>
+<ul aria-label="信源状态列表" id="jw-results" tabindex="0"></ul>
+<div class="jw-dfoot">状态来自最近一次采集，正常不代表有新内容。时间为北京时间。榜单接口单独运行。</div>
+</dialog></body>
+</html>
+

@@ -1,0 +1,76 @@
+{
+  "sample_mode": false,
+  "bgm_enrich": true,
+  "schedule_minutes": 60,
+  "sources": [
+    {
+      "id": "dmhy",
+      "name": "动漫花园",
+      "homepage": "https://share.dmhy.org/",
+      "url": "https://share.dmhy.org/topics/rss/sort_id/2/rss.xml",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 200,
+      "refresh_minutes": 30
+    },
+    {
+      "id": "mikan",
+      "name": "Mikan Project",
+      "homepage": "https://mikanani.me/",
+      "url": "https://mikanani.me/RSS/Classic",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 100,
+      "refresh_minutes": 30,
+      "resolve_magnet": true,
+      "resolve_workers": 8
+    },
+    {
+      "id": "acgrip",
+      "name": "ACG.RIP",
+      "homepage": "https://acg.rip/",
+      "url": "https://acg.rip/.xml",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 150,
+      "refresh_minutes": 30,
+      "rss_pages": 5
+    },
+    {
+      "id": "nyaa",
+      "name": "Nyaa",
+      "homepage": "https://nyaa.si/",
+      "url": "https://nyaa.si/?page=rss&c=1_0&f=0",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 75,
+      "refresh_minutes": 30
+    },
+    {
+      "id": "acgnx",
+      "name": "ACGNX",
+      "homepage": "https://share.acgnx.se/",
+      "url": "https://share.acgnx.se/rss.xml",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 50,
+      "refresh_minutes": 30
+    },
+    {
+      "id": "kisssub",
+      "name": "KissSub",
+      "homepage": "https://kisssub.org/",
+      "url": "https://kisssub.org/rss.xml",
+      "kind": "bt",
+      "enabled": true,
+      "direct": false,
+      "max_items": 50,
+      "refresh_minutes": 30
+    }
+  ]
+}
